@@ -1,0 +1,27 @@
+{
+  "phase": "4",
+  "chat_url": "https://chat-bmcjip66aa-uc.a.run.app",
+  "ui_url": "https://storage.googleapis.com/clouds-labs-jacopit-eurecomgpt/index.html",
+  "before": {
+    "session_id": "grade-b53e98",
+    "chat_replies": 3,
+    "instance": "8dcad181",
+    "store": "memory",
+    "history_status": 200,
+    "message_count": 6
+  },
+  "sample": {
+    "question": "love and death",
+    "reply": " be to sone\nWas the a prinuted news now of it:\nSeveng in that be should it islee",
+    "retrieved": [
+      45,
+      26,
+      33
+    ]
+  },
+  "after": {
+    "instance": "47ef551d",
+    "history_status": 404,
+    "message_count": 0
+  }
+}
